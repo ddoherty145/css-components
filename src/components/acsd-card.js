@@ -1,5 +1,3 @@
-import { css } from '../styles/acsd.css' // or just rely on global if already imported
-
 class AcsdCard extends HTMLElement {
   constructor() {
     super()
