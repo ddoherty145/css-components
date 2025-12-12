@@ -458,6 +458,41 @@
   .tabs__panel {
     padding: var(--space-lg) 0;
   }
+
+  /* Web Component Tabs */
+  acsd-tabs {
+    display: block;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 0;
+  }
+
+  acsd-tabs > acsd-tab {
+    display: inline-block;
+    padding: var(--space-sm) var(--space-lg);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--color-muted);
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+    margin-right: var(--space-sm);
+    margin-bottom: -1px;
+  }
+
+  acsd-tabs > acsd-tab:hover {
+    color: var(--color-primary);
+  }
+
+  acsd-tabs > acsd-tab[aria-selected="true"] {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+  }
+
+  acsd-tabs > acsd-tab-panel {
+    padding: var(--space-lg) 0;
+    display: block;
+  }
 }
 
 /* =============== UTILITIES =============== */
